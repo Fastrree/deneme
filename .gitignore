@@ -1,3 +1,27 @@
-Nothing should be ignored in this case, as the only change is adding a single HTML file (`luxury_watch.html`), which is a source code file and not a build artifact, dependency, or temporary file. Therefore, no .gitignore rules are needed.
+# Examples 1:
 
-Output: (empty)
+# Project with artifacts:
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+dist/
+build/
+# Dependencies
+.venv/
+venv/
+node_modules/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+# Environment
+.env
+.env.local
+.env.*
+# Editors
+.vscode/
+.idea/
+# Original rules preserved
+*.log
